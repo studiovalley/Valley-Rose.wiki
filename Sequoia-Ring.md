@@ -1,0 +1,3 @@
+![Sequoia Ring](https://cdn.shopify.com/s/files/1/1994/1391/products/Valley_rose_sequoia_ring_2000x_776e5812-0c10-4bde-8fa5-bc2a0008e26d_600x@2x.jpg?v=1633813789)
+
+The [**Sequoia ring**](https://valleyrosestudio.com/search?q=Sequoia%20Ring*) has us pining for mountain hikes and exploring California’s wild and romantic landscapes. The ring features a hand-carved organic mountain range with a flat edge making it the perfect rustic wedding band or anniversary band for your unique bridal stack.
